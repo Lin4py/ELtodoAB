@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "your-firebase-project-id",
+    "alias-el-todo-ab": "el-todo-ab"
+  },
+  "targets": {},
+  "etags": {}
+}
